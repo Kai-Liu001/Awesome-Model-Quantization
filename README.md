@@ -157,6 +157,7 @@ This repository contains low-bit quantization papers from 2020 to 2026.
 - [ICML 2026](https://icml.cc/virtual/2026/poster/66147) PsumQuant: In-line Post-training Partial Sum Quantizer for Energy Efficient NPU Inference 
 - [ICML 2026](https://icml.cc/virtual/2026/poster/64402) Towards Sub-second Biological Foundation Model Infrastructure: A Quantized Consistency Diffusion Framework for Molecular Docking 
 - [ICML 2026](https://icml.cc/virtual/2026/poster/62778) MixFP4: Extending NVFP4 to Mixed Micro-Format via Scale-Bit Reuse and Tensor Core Co-design
+- [AAAI 2026](https://ojs.aaai.org/index.php/AAAI/article/view/39039) InfoQ: Mixed-Precision Quantization via Global Information Flow
 
 ### 2025
 - [NeurIPS 2025](https://neurips.cc/virtual/2025/poster/119764) QBasicVSR: Temporal Awareness Adaptation Quantization for Video Super-Resolution 

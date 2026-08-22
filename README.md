@@ -157,8 +157,12 @@ This repository contains low-bit quantization papers from 2020 to 2026.
 - [ICML 2026](https://icml.cc/virtual/2026/poster/66147) PsumQuant: In-line Post-training Partial Sum Quantizer for Energy Efficient NPU Inference 
 - [ICML 2026](https://icml.cc/virtual/2026/poster/64402) Towards Sub-second Biological Foundation Model Infrastructure: A Quantized Consistency Diffusion Framework for Molecular Docking 
 - [ICML 2026](https://icml.cc/virtual/2026/poster/62778) MixFP4: Extending NVFP4 to Mixed Micro-Format via Scale-Bit Reuse and Tensor Core Co-design
-- [AAAI 2026](https://ojs.aaai.org/index.php/AAAI/article/view/39039) InfoQ: Mixed-Precision Quantization via Global Information Flow
 
+- [AAAI 2026](https://ojs.aaai.org/index.php/AAAI/article/view/39039) InfoQ: Mixed-Precision Quantization via Global Information Flow
+- [AAAI 2026](https://ojs.aaai.org/index.php/AAAI/article/view/39259) BIQ: Bisection Interval Quantization for Communication-efficient Federated Learning
+- [AAAI 2026](https://ojs.aaai.org/index.php/AAAI/article/view/37989) Bi-VLM: Binary Post-Training Quantization for Vision-Language Models
+- [AAAI 2026](https://ojs.aaai.org/index.php/AAAI/article/view/39416) BD-Net: Has Depth-Wise Convolution Ever Been Applied in Binary Neural Networks?
+  
 ### 2025
 - [NeurIPS 2025](https://neurips.cc/virtual/2025/poster/119764) QBasicVSR: Temporal Awareness Adaptation Quantization for Video Super-Resolution 
 - [NeurIPS 2025](https://arxiv.org/abs/2502.02631) ParetoQ: Improving Scaling Laws in Extremely Low-bit LLM Quantization
